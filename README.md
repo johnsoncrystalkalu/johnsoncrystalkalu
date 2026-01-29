@@ -9,35 +9,13 @@ I’m a Software Developer with a strong focus on backend development, building 
 - Database design and optimization  
 - Writing clean, maintainable, and testable code  
 
-### 🛠 Tech Stack
-- **Languages:** PHP, JavaScript, SQL  
-- **Frameworks:** Laravel, Vue.js  
-- **Frontend:** HTML, CSS, Bootstrap  
-- **Databases:** MySQL  
-- **Tools:** Git, GitHub, VS Code, cPanel  
-- **Others:** REST APIs, MVC architecture  
-
-### 🌱 Currently Learning
-- Advanced Laravel testing and architecture  
-- Vue.js for richer frontend experiences  
-- DevOps basics and CI/CD workflows  
-
 ### 🤝 Open To
 - Remote full time or contract roles  
-- Collaborating on meaningful open source projects  
-- Building products with social impact  
+- Collaborating on meaningful open source projects
 
 ### 📌 Projects & Communities
 - Founder of **Hopeful Me** and **The Lioness Hub**  
 - Building platforms in healthcare, community development, and education  
 
-### 💬 Ask Me About
-- PHP and Laravel  
-- Backend architecture  
-- Building real world web applications  
-
 ### 📫 Let’s Connect
 - Website: https://johnsoncrystalkalu.com  
-- GitHub: https://github.com/johnsoncrystalkalu  
-
-⚡ Fun fact: I love building things that outlive hype and actually help people.
